@@ -1,0 +1,36 @@
+.box{
+    width: 200px; height: 200px;
+    background-color: green;
+    animation-name: changeCOlor;
+    animation-duration: 3s;
+    animation-iteration-count: 3;
+}
+@keyframes changeCOlor{
+    0%, from{background-color: red;}
+    50%{background-color: yellow;}
+    100%, to{background-color: skyblue;}
+}
+.box1{
+    width: 100px;height: 100px; background-color: brown;
+    animation-name: move; animation-duration: 5s;
+    position: relative;
+        animation-iteration-count: 3;
+animation-direction: alternate;
+animation-fill-mode: both;
+    
+}
+@keyframes move{
+    0%{left:0;}
+    100%{left: 500px;}
+    50%{background-color: rgb(0, 255, 13);}
+}
+
+
+
+
+
+
+
+
+
+
